@@ -1,0 +1,5 @@
+# dsh-budget-bar 的 bundle patch：把自己挂进配置树
+# id 必须与包名一致（商城/加载器按它比对 entry ID）
+- insert:
+    - id: dsh-budget-bar
+      name: 'dsh-budget-bar'
