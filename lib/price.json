@@ -1,0 +1,18 @@
+{
+  "_说明": "deepseek-flash 单价，来源 https://api-docs.deepseek.com/zh-cn/quick_start/pricing （2026-11-05 抄）。改价只改这个文件，插件每次刷新都会重读，不用重启。",
+  "model": "deepseek-flash",
+  "currency": "CNY",
+  "balanceTtlMs": 600000,
+  "perMillion": {
+    "cacheHit": { "offPeak": 0.02, "peak": 0.04 },
+    "cacheMiss": { "offPeak": 1, "peak": 2 },
+    "output": { "offPeak": 4, "peak": 8 }
+  },
+  "peak": {
+    "_说明": "北京时间周一至周五 9:00-12:00、14:00-18:00 为高峰；周末与法定节假日全天空闲。节假日未内置，那几天会略高估。",
+    "timeZone": "Asia/Shanghai",
+    "windows": [[9, 12], [14, 18]],
+    "workdaysOnly": true
+  },
+  "holidays": []
+}
