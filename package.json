@@ -1,0 +1,42 @@
+{
+  "name": "dsh-budget-bar",
+  "version": "0.1.0",
+  "description": "余额 / 花费看板：输入框下方一条，折叠显示余额·今日·上一轮·命中率，展开看七天柱与按会话拆分。纯本地读会话文件 + 官方余额接口，不经过模型、不烧 token。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "usage",
+    "balance",
+    "cost"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/"
+  }
+}
